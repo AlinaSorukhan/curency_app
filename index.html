@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Currency Converter 💱</title>
+    <link rel="stylesheet" href="style.css">
+
+   
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Choices.js -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/choices.js/public/assets/styles/choices.style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Currency Converter 💱</h1>
+    <p class="hint">Enter amount and choose currencies to convert in real time.</p>
+
+    <input id="amount" type="number" value="1" step="0.5">
+
+    <div class="selectors">
+        <select id="fromCurrency"></select>
+        <span class="arrow">→</span>
+        <select id="toCurrency"></select>
+    </div>
+
+    <!-- Кнопка конвертации -->
+    <button id="convertBtn">Convert</button>
+
+    <!-- Результат -->
+    <div id="result"></div>
+
+    <!-- Диапазоны графика -->
+    <div class="range-buttons">
+        <button class="range-btn active" data-range="5D">5D</button>
+        <button class="range-btn" data-range="1M">1M</button>
+        <button class="range-btn" data-range="1Y">1Y</button>
+        <button class="range-btn" data-range="5Y">5Y</button>
+        <button class="range-btn" data-range="MAX">MAX</button>
+    </div>
+
+    <!-- График -->
+    <canvas id="currencyChart"></canvas>
+</div>
+
+
+<!-- Скрипты -->
+
+<script src="https://cdn.jsdelivr.net/npm/choices.js/public/assets/scripts/choices.min.js"></script>
+<script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+/* БАЗА */
+body {
+    margin: 0;
+    font-family: Roboto, Arial, sans-serif;
+    background: #f1f3f4;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 40px 16px;
+    color: #202124;
+}
+
+/* КАРТОЧКА */
+.container {
+    background: #ffffff;
+    padding: 32px;
+    border-radius: 16px;
+    width: 720px;
+    max-width: 100%;
+    box-shadow:
+        0 1px 2px rgba(0,0,0,0.05),
+        0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* ЗАГОЛОВОК */
+h1 {
+    font-size: 28px;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+/* ПОДСКАЗКА */
+.hint {
+    color: #5f6368;
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+/* INPUT */
+input {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 16px;
+    border: 1px solid #dadce0;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+
+
+/* прячем обычный select (его заменяет Choices) */
+.selectors select {
+    display: none;
+}
+
+/* блок Choices */
+.choices {
+    width: 250px !important;
+}
+
+.choices__inner {
+    min-height: 44px;
+    border-radius: 8px;
+    border: 1px solid #dadce0;
+}
+
+/* ограничение высоты списка */
+.choices__list--dropdown {
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+/* стрелка */
+.arrow {
+    font-size: 22px;
+    color: #5f6368;
+}
+
+/* КНОПКА CONVERT */
+#convertBtn {
+    background: #1a73e8;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    display: block;
+    margin: 10px auto 0 auto;
+}
+
+#convertBtn:hover {
+    background: #1669c1;
+}
+
+/* РЕЗУЛЬТАТ */
+#result {
+    margin-top: 24px;
+    font-size: 22px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Контейнер селектов */
+.selectors {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin: 20px 0;
+}
+
+/* Выравнивание Choices */
+.choices {
+    width: 50% !important; }
+
+#currencyChart {
+    width: 100%;
+    height: 400px;
+    margin-top: 30px;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 16px;
+    border: 1px solid #e0e3e7;
+}
+
+/* КНОПКИ ДИАПАЗОНА ГРАФИКА */
+
+.range-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 14px;
+}
+
+/*  КНОПКИ ГРАФИКА  */
+
+.range-buttons{
+    display:flex;
+    justify-content:center;
+    gap:8px;
+    margin-top:14px;
+}
+
+button.range-btn{
+    background:#ffffff;
+    color:#5f6368;
+    border:1px solid #dadce0;
+
+    padding:4px 10px;
+    font-size:12px;
+    font-weight:500;
+
+    border-radius:14px;
+
+    width:auto !important;
+    min-width:38px;
+    height:28px;
+
+    margin:0;
+    cursor:pointer;
+
+    transition:all 0.15s ease;
+}
+
+button.range-btn:hover{
+    background:#0caeff;
+    transform:none;
+    box-shadow:none;
+}
+
+button.range-btn.active{
+    background:#1a73e8;
+    color:white;
+    border-color:#1a73e8;
+}
+
